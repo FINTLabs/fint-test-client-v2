@@ -14,9 +14,9 @@
   "dependencies": {
     "@navikt/ds-css": "7.33.3",
     "@navikt/ds-react": "7.33.3",
-    "axios": "^1.15.2",
+    "axios": "^1.20.0",
     "client-oauth2": "4.3.3",
-    "novari-frontend-components": "3.1.1",
+    "novari-frontend-components": "12.0.1",
     "querystring-es3": "^0.2.1",
     "react": "19.2.0",
     "react-dom": "19.2.0",
@@ -31,7 +31,7 @@
     "prettier": "^3.6.2",
     "tailwindcss": "4.1.17",
     "typescript": "5.9.3",
-    "vite": "^7.2.2",
+    "vite": "^7.3.8",
     "vite-plugin-node-polyfills": "^0.24.0",
     "vite-tsconfig-paths": "^5.1.4"
   },
